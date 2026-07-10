@@ -1,0 +1,37 @@
+{
+  "name": "groapp-register-e2e-testing",
+  "version": "1.0.0",
+  "description": "E2E Testing untuk fitur Register GroApp menggunakan Playwright dengan Clean Architecture",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test e2e/specs/auth/register/register.spec.ts",
+    "test:all": "playwright test",
+    "test:dev": "cross-env TEST_ENV=dev playwright test e2e/specs/auth/register/register.spec.ts",
+    "test:staging": "cross-env TEST_ENV=staging playwright test e2e/specs/auth/register/register.spec.ts",
+    "test:ui": "playwright test e2e/specs/auth/register/register.spec.ts --ui",
+    "test:headed": "playwright test e2e/specs/auth/register/register.spec.ts --headed",
+    "test:debug": "playwright test e2e/specs/auth/register/register.spec.ts --debug",
+    "test:smoke": "playwright test e2e/specs/auth/register/register.spec.ts --grep @smoke",
+    "test:regression": "playwright test e2e/specs/auth/register/register.spec.ts --grep @regression",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen"
+  },
+  "keywords": [
+    "playwright",
+    "e2e",
+    "testing",
+    "groapp",
+    "clean-architecture",
+    "pom"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@faker-js/faker": "^9.2.0",
+    "@playwright/test": "^1.49.1",
+    "@types/node": "^22.10.5",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.4.7",
+    "typescript": "^5.7.2"
+  }
+}

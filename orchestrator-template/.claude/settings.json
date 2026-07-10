@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Write",
+      "Edit",
+      "Bash",
+      "Glob",
+      "Grep",
+      "Agent",
+      "TaskCreate",
+      "TaskUpdate",
+      "TaskList",
+      "TaskGet",
+      "ExitPlanMode",
+      "AskUserQuestion",
+      "WebFetch",
+      "WebSearch",
+      "PowerShell",
+      "CronCreate",
+      "CronDelete",
+      "CronList",
+      "ScheduleWakeup"
+    ],
+    "deny": [
+      "TaskOutput",
+      "TaskStop"
+    ]
+  }
+}

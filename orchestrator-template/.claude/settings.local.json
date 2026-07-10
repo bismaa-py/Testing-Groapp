@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx playwright *)",
+      "PowerShell(Copy-Item *)",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\NANDA\\\\OneDrive\\\\Dokumen\\\\Folder Bisma\\\\Testing Groapp\\\\test-results\" -Recurse | Measure-Object -Property Length -Sum | Select-Object Count, @{N='SizeMB';E={[math]::Round\\($_.Sum/1MB,2\\)}})",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\NANDA\\\\OneDrive\\\\Dokumen\\\\Folder Bisma\\\\Testing Groapp\\\\playwright-report\" -Recurse | Measure-Object -Property Length -Sum | Select-Object Count, @{N='SizeMB';E={[math]::Round\\($_.Sum/1MB,2\\)}})",
+      "Bash(rm -f \"C:/Users/NANDA/OneDrive/Dokumen/Folder Bisma/Testing Groapp/e2e/data/generators/user.generator.ts\")",
+      "Bash(rmdir \"C:/Users/NANDA/OneDrive/Dokumen/Folder Bisma/Testing Groapp/e2e/data/generators\")",
+      "Bash(rm -rf \"C:/Users/NANDA/OneDrive/Dokumen/Folder Bisma/Testing Groapp/e2e/api\" \"C:/Users/NANDA/OneDrive/Dokumen/Folder Bisma/Testing Groapp/e2e/services\" \"C:/Users/NANDA/OneDrive/Dokumen/Folder Bisma/Testing Groapp/e2e/utils\")"
+    ]
+  }
+}
